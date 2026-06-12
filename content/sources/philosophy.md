@@ -15,7 +15,7 @@ tags: [source]
 Stoicism. Sisyphus. Etc.
 # Gurren Lagann: A Philosophical Analysis
 
-Gurren Lagann is insanity par excellence, but we mustn't dismiss this farce on the grounds of superficial experiences. If life teaches us anything, it is that our sensory organs are proficient at gathering information but require a filtering cognition to unearth the mysteries that lie underneath. We must therefore peel back the veneer of explosive colors, outlandish personalities, and extravagant mecha transformations to grasp the underlying message that is so stark it might as well be Yoko Littner standing completely naked in your bedroom.
+Gurren Lagann is insanity par excellence, but we mustn't dismiss this farce on the grounds of superficial experiences. If life teaches us anything, it is that our sensory organs are proficient at gathering information but require a filtering cognition to unearth the mysteries that lie underneath. We must therefore peel back the veneer of explosive colors, outlandish personalities, and extravagant mecha transformations to grasp the underlying message that is so stark.
 
 "But Gurren Lagann is a nonsensical meta-anime that is a parody of the mecha genre," you might say. Perhaps. But suppose we take the goal of breaking through the heavens as a serious proposition. Could we thusly claim that Kamina's rhetoric is meta in and of itself, speaking to a generation of apathetic youth who lost their purpose and gravitated towards nihilism in all of its repugnance?
 
